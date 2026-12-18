@@ -10,7 +10,7 @@ Re-colour [zig~zag](https://www.zig-zag.fm) your way: preset themes, your own co
 <img width="74" height="49" alt="Screenshot 2026-12-18 134758" src="https://github.com/user-attachments/assets/c8dfc497-262f-49b9-95ed-a45a377e09cd" />
 <p align="center">
   <a href="https://youtu.be/AMtiHZoUF2M">
-    <img src="video-thumbnail.jpg" alt="Watch the video" width="640">
+    <img width="640" alt="Watch the video" src="https://github.com/user-attachments/assets/…" />
   </a>
 </p>
 
