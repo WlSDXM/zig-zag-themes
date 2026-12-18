@@ -8,6 +8,7 @@ Re-colour [zig~zag](https://www.zig-zag.fm) your way: preset themes, your own co
 <img width="1094" height="643" alt="Screenshot 2026-12-18 133848" src="https://github.com/user-attachments/assets/d535a569-7e75-4367-8cbf-e6c0130936f4" />
 <img width="322" height="1027" alt="Screenshot 2026-12-18 133814" src="https://github.com/user-attachments/assets/3f2282b1-ae7c-43cb-a876-c37c9c627a7c" />
 <img width="74" height="49" alt="Screenshot 2026-12-18 134758" src="https://github.com/user-attachments/assets/c8dfc497-262f-49b9-95ed-a45a377e09cd" />
+[![Watch the video](https://img.youtube.com/vi/AMtiHZoUF2M/maxresdefault.jpg)](https://youtu.be/AMtiHZoUF2M)
 
 ## Open it
 - The **palette button** at the top right, next to the notifications bell
