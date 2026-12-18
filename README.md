@@ -2,17 +2,15 @@
 
 Re-colour [zig~zag](https://www.zig-zag.fm) your way: preset themes, your own colours and fonts, see-through and frosted glass panels, scanlines and glow. Save your themes and share them with friends.
 
+## Video
+[zig~zag themes on ZigZag FM, watch on YouTube](https://youtu.be/AMtiHZoUF2M)
+
 ## Screenshots
 <img width="1915" height="912" alt="Screenshot 2026-12-18 134048" src="https://github.com/user-attachments/assets/52aa751a-b6e8-4eef-b3bb-788e24f4c23d" />
 <img width="1919" height="915" alt="Screenshot 2026-12-18 133944" src="https://github.com/user-attachments/assets/29ac481b-461d-4c6d-8564-6e31defbb7a4" />
 <img width="1094" height="643" alt="Screenshot 2026-12-18 133848" src="https://github.com/user-attachments/assets/d535a569-7e75-4367-8cbf-e6c0130936f4" />
 <img width="322" height="1027" alt="Screenshot 2026-12-18 133814" src="https://github.com/user-attachments/assets/3f2282b1-ae7c-43cb-a876-c37c9c627a7c" />
 <img width="74" height="49" alt="Screenshot 2026-12-18 134758" src="https://github.com/user-attachments/assets/c8dfc497-262f-49b9-95ed-a45a377e09cd" />
-<p align="center">
-  <a href="https://youtu.be/AMtiHZoUF2M">
-    <img width="640" alt="Watch the video" src="https://github.com/user-attachments/assets/…" />
-  </a>
-</p>
 
 ## Open it
 - The **palette button** at the top right, next to the notifications bell
